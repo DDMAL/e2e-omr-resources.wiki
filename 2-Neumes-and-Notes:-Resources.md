@@ -5,4 +5,4 @@ This page is meant to stand as a reference section for users unfamiliar with the
 
 For now, the following document contains basic shapes and terminology for the notes, staff, clef, and directions you will most commonly encounter. This reference section will be expanded. 
 
-[Paleography F23 - LU on chant notation.pdf](https://github.com/DDMAL/e2e-omr-resources/files/14541273/Paleography.F23.-.LU.on.chant.notation.pdf)
+[Liber Usualis - Preface and Guide to Interpretation.pdf](https://github.com/DDMAL/e2e-omr-resources/files/14541313/Liber.Usualis.-.Preface.and.Guide.to.Interpretation.pdf)
