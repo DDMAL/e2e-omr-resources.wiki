@@ -1,0 +1,8 @@
+> [!note]
+> This page is currently under construction, with more information added over the Winter 2024 and Summer 2024 semesters. 
+
+This page is meant to stand as a reference section for users unfamiliar with the various terminology associated with medieval manuscripts, music, and music notation, such as neumes, with a particular focus (for the time being) on square notation. 
+
+For now, the following document contains basic shapes and terminology for the notes, staff, clef, and directions you will most commonly encounter. This reference section will be expanded. 
+
+[Paleography F23 - LU on chant notation.pdf](https://github.com/DDMAL/e2e-omr-resources/files/14541273/Paleography.F23.-.LU.on.chant.notation.pdf)
