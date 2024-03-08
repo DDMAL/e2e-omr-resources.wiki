@@ -6,3 +6,9 @@ This page is meant to stand as a reference section for users unfamiliar with the
 For now, the following document contains basic shapes and terminology for the notes, staff, clef, and directions you will most commonly encounter. This reference section will be expanded. 
 
 [Liber Usualis - Preface and Guide to Interpretation.pdf](https://github.com/DDMAL/e2e-omr-resources/files/14541313/Liber.Usualis.-.Preface.and.Guide.to.Interpretation.pdf)
+
+
+
+
+> [!note]
+> Catholic Church. 1961. "The Liber Usualis: with Introduction and Rubrics in English." Tournai; New York: Desclee Company. [Full text](http://www.waltercosand.com/CosandScores/Composers%20L-P/Liber%20Usualis/LU1_Introduction__Preface__et_alia.pdf).
