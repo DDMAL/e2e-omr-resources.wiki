@@ -11,4 +11,4 @@ For now, the following document contains basic shapes and terminology for the no
 
 
 > [!note]
-> Catholic Church. 1961. "The Liber Usualis: with Introduction and Rubrics in English." Tournai; New York: Desclee Company. [Full text](http://www.waltercosand.com/CosandScores/Composers%20L-P/Liber%20Usualis/LU1_Introduction__Preface__et_alia.pdf).
+> Catholic Church. eds. Benedictines of Solesmes. 1961. _The Liber Usualis: with Introduction and Rubrics in English_. Tournai; New York: Desclee Company. [Full text](http://www.waltercosand.com/CosandScores/Composers%20L-P/Liber%20Usualis/LU1_Introduction__Preface__et_alia.pdf).
