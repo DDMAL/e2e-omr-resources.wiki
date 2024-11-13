@@ -2,6 +2,12 @@
 
 ## Pixel
 
+### The `Background removal` job is removing elements from the foreground as well. How do I get them back?
+As things are now (November 2024), you can't get elements back that have been removed by the `Background removal` job. If you feel that too many elements are missing, it's best to [remove the job altogether](https://github.com/DDMAL/e2e-omr-resources/wiki/2.0-Pixel-and-layer-separation-training#25-annex-running-pixel-without-background-removal). This will mean more work for the first Pixel iteration, because you have to paint over all the elements yourself. However, after that first iteration [you can use the `Fast Pixelwise` job to pre-separate the layers](https://github.com/DDMAL/e2e-omr-resources/wiki/2.0-Pixel-and-layer-separation-training#24-running-the-pixel-workflow-for-the-second--or-any-subsequent--time). This usually works quite well, even in the early stages, so you really only have to do all the work once.
+
+### I've clicked on the black square and closed the tutorial pop-up, but I can't find the layer editing tools.
+The layer editing tools are hiding at the bottom of the page, beneath the folio image. You can scroll down to them by bringing your mouse below the folio image, or using the scroll bar to the right of your screen.
+
 ## IC
 
 ### The `Fast Pixelwise Analysis of Music Document, Classifying` job is failing.
