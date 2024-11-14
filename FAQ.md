@@ -1,6 +1,4 @@
-# Frequently asked questions
-
-## Pixel
+# Pixel
 
 ### The `Background removal` job is removing elements from the foreground as well. How do I get them back?
 As things are now (November 2024), you can't get elements back that have been removed by the `Background removal` job. If you feel that too many elements are missing, it's best to [remove the job altogether](https://github.com/DDMAL/e2e-omr-resources/wiki/2.0-Pixel-and-layer-separation-training#25-annex-running-pixel-without-background-removal). This will mean more work for the first Pixel iteration, because you have to paint over all the elements yourself. However, after that first iteration [you can use the `Fast Pixelwise` job to pre-separate the layers](https://github.com/DDMAL/e2e-omr-resources/wiki/2.0-Pixel-and-layer-separation-training#24-running-the-pixel-workflow-for-the-second--or-any-subsequent--time). This usually works quite well, even in the early stages, so you really only have to do all the work once.
@@ -8,7 +6,7 @@ As things are now (November 2024), you can't get elements back that have been re
 ### I've clicked on the black square and closed the tutorial pop-up, but I can't find the layer editing tools.
 The layer editing tools are hiding at the bottom of the page, beneath the folio image. You can scroll down to them by bringing your mouse below the folio image, or using the scroll bar to the right of your screen.
 
-## IC
+# IC
 
 ### The `Fast Pixelwise Analysis of Music Document, Classifying` job is failing.
 The most probable thing happening is that your number of output ports doesn't match your number of input ports. If you have five input ports (Image, Model 1, Model 2, Model 3, Background Model), you should have four output ports (Layer 1, Layer 2, Layer 3, Background layer). Even if you're only using Layer 1 in the Interactive Classifier workflow, the job will fail if it doesn't have the correct number of output ports.
@@ -24,7 +22,7 @@ The first thing to do here is to check the glyphs in the 'Classified Glyphs' tab
 - Another potential problem is that the weirdly shaped glyphs have nowhere to go. The IC has to classify every glyph it encounters; it doesn't know to dismiss a weird neume unless we teach it to. The way to do this is to create 'skip' classes. You can create several: skip.dot for dots, skip.patch for patches, skip.line for horizontal lines. Unlike the neume classes, where [the name is extremely important](https://github.com/DDMAL/e2e-omr-resources/wiki/5.0-Resources-for-OMR#understanding-the-mei-mapping-file), you can name the skip classes whatever you want! The whole point of them is that they don't have an assigned code in the MEI encoding file, so they'll disappear.
 After all this, it's important to remember that the IC will eventually reach a point where it can't do better, regardless of how much more data you give it. When you recognize that you've reached that point, you'll know it's time to stop. Future mistakes can be fixed in [Neon](https://github.com/DDMAL/Neon/wiki)!
 
-## End-to-end OMR
+# End-to-end OMR
 
 ### The `Fast Pixelwise Analysis of Music Document, Classifying` job is failing.
 The most probable thing happening is that your number of output ports doesn't match your number of input ports. If you have five input ports (Image, Model 1, Model 2, Model 3, Background Model), you should have four output ports (Layer 1, Layer 2, Layer 3, Background layer). Even if you're only using Layer 1 in the Interactive Classifier workflow, the job will fail if it doesn't have the correct number of output ports.
