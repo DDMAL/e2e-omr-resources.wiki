@@ -1,3 +1,11 @@
+# General Rodan functions
+
+### I've uploaded the resources I need for my workflow, but they're not appearing in the 'Available Resources' list of the input port resource assignment pop-up.
+Most probably, this is just rodan taking its time. There can be a delay between uploading a file and that file actually appearing in the 'Resources' list. If you uploaded a resource right before opening the workflow, it might not appear in the 'Available Resources' list right away. All you have to do is leave the workflow page and come back and the file should appear.
+If it still doesn't, check that the file type is correct. The required file type for every input port is listed in the diagrams of each workflow. If the file type of an uploaded file is wrong, that file won't show up in the 'Available Resources' list. The file type of a resource is listed after its name, under 'Type'. Two things are possible here:
+- Check the original file you uploaded to make sure it's the correct type. If it's not, you'll have to convert it to the correct type before uploading it to rodan.
+- If you definitely uploaded the correct file type, but rodan is calling it something else, you can change a file type by selecting the resource and scrolling to the bottom of the right-hand menu. You should see a drop-down menu titled 'Type'. You can select the correct file type there. 
+
 # Pixel
 
 ### The `Background removal` job is removing elements from the foreground as well. How do I get them back?
