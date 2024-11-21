@@ -6,6 +6,9 @@ If it still doesn't, check that the file type is correct. The required file type
 - Check the original file you uploaded to make sure it's the correct type. If it's not, you'll have to convert it to the correct type before uploading it to rodan.
 - If you definitely uploaded the correct file type, but rodan is calling it something else, you can change a file type by selecting the resource and scrolling to the bottom of the right-hand menu. You should see a drop-down menu titled 'Type'. You can select the correct file type there. 
 
+### When I come back to a workflow, some of the jobs have moved.
+That's just a rodan quirk! It doesn't impeded Rodan's functions in any way, it just means you can't align your jobs nicely and keep them that way.
+
 # Pixel
 
 ### The `Background removal` job is removing elements from the foreground as well. How do I get them back?
