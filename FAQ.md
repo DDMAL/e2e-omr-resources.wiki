@@ -22,6 +22,13 @@ This can happen in two ways: pixel is taking a moment to load, or an image size 
 In the first case, you can troubleshoot by zooming in a few degrees within pixel then to the original and it might snap to the correct place. Otherwise, try zooming in and out using your browser (command + for mac, ctrl + for windows etc.). From there, closing out and reopening the pixel tab can correct for this. 
 In the second case, this usually happens if you are in an ensuing iteration of pixel, wherein you're using produced layers from the classifying job to "predict" pixel layers. You may have already done this image, or the image you've put into the classifying job at the top of the workflow is significantly larger (or smaller) than the original image. Try to keep your manuscript images all about the same size; if you need to resize your images make sure you're consistently resizing them by the same amount (e.g., always 50%, not sometimes 30% and sometimes 70%). 
 
+# Training
+### I've trained iteratively, but suddenly my models are separating terribly—what gives? 
+This may be for a few reasons. 
+1) The images you're trying to add are too different. Backtrack a little to the most recent model which did work, and add one single new patch at a time. I recommend starting with a single page and its immediate neighbors. It is possible you may need to make distinct models per section of a manuscript or document (e.g., "early manuscript model" versus "late manuscript model"). 
+2) You don't have enough samples! There are twenty available sample inputs- you can use them all! Make sure you're grabbing multiple samples (at least two) per page. 
+3) You don't have a training file as an input. You can use previous training files as inputs- experiment by adding other models which had worked successfully. 
+
 # IC
 
 ### The `Fast Pixelwise Analysis of Music Document, Classifying` job is failing.
@@ -38,6 +45,9 @@ The first thing to do here is to check the glyphs in the 'Classified Glyphs' tab
 - Another potential problem is that the weirdly shaped glyphs have nowhere to go. The IC has to classify every glyph it encounters; it doesn't know to dismiss a weird neume unless we teach it to. The way to do this is to create 'skip' classes. You can create several: skip.dot for dots, skip.patch for patches, skip.line for horizontal lines. Unlike the neume classes, where [the name is extremely important](https://github.com/DDMAL/e2e-omr-resources/wiki/5.0-Resources-for-OMR#understanding-the-mei-mapping-file), you can name the skip classes whatever you want! The whole point of them is that they don't have an assigned code in the MEI encoding file, so they'll disappear.
 
 After all this, it's important to remember that the IC will eventually reach a point where it can't do better, regardless of how much more data you give it. When you recognize that you've reached that point, you'll know it's time to stop. Future mistakes can be fixed in [Neon](https://github.com/DDMAL/Neon/wiki)!
+
+### I keep highlighting more than I mean to- is there any other way to select and deselect images? 
+Regrettably we do not yet have the ability to _de_-select a glyph if it has been accidentally grabbed in a highlight (when you click and drag over an area to grab all glyphs) or when you are attempting to grab only one thing at a time. It is possible to grab multiple items at a time, either by clicking and dragging a field over the glyphs you want to select, by holding down shift while you click the glyphs you want to group _on the image_, or by holding down shift and clicking the glyphs inside the glyph window at the top of the page. 
 
 # End-to-end OMR
 
