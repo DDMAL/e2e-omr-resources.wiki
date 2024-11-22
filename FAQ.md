@@ -17,6 +17,11 @@ As things are now (November 2024), you can't get elements back that have been re
 ### I've clicked on the black square and closed the tutorial pop-up, but I can't find the layer editing tools.
 The layer editing tools are hiding at the bottom of the page, beneath the folio image. You can scroll down to them by bringing your mouse below the folio image, or using the scroll bar to the right of your screen.
 
+### When I try to highlight on my image, the highlighting is showing up in the wrong place. 
+This can happen in two ways: pixel is taking a moment to load, or an image size mismatch is at hand in a later iteration of pixel. 
+In the first case, you can troubleshoot by zooming in a few degrees within pixel then to the original and it might snap to the correct place. Otherwise, try zooming in and out using your browser (command + for mac, ctrl + for windows etc.). From there, closing out and reopening the pixel tab can correct for this. 
+In the second case, this usually happens if you are in an ensuing iteration of pixel, wherein you're using produced layers from the classifying job to "predict" pixel layers. You may have already done this image, or the image you've put into the classifying job at the top of the workflow is significantly larger (or smaller) than the original image. Try to keep your manuscript images all about the same size; if you need to resize your images make sure you're consistently resizing them by the same amount (e.g., always 50%, not sometimes 30% and sometimes 70%). 
+
 # IC
 
 ### The `Fast Pixelwise Analysis of Music Document, Classifying` job is failing.
