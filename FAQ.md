@@ -28,6 +28,7 @@ This may be for a few reasons.
 1) The images you're trying to add are too different. Backtrack a little to the most recent model which did work, and add one single new patch at a time. I recommend starting with a single page and its immediate neighbors. It is possible you may need to make distinct models per section of a manuscript or document (e.g., "early manuscript model" versus "late manuscript model"). 
 2) You don't have enough samples! There are twenty available sample inputs- you can use them all! Make sure you're grabbing multiple samples (at least two) per page. 
 3) You don't have a training file as an input. You can use previous training files as inputs- experiment by adding other models which had worked successfully. 
+4) The training isn't actually improving per round. Right click, or click and select 'settings', on the `Training` job in the workflow, and reduce epochs. The default is often significantly higher than what you actually need—try reducing to ten and move from there. This will also speed up your training time. 
 
 # IC
 
