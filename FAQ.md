@@ -1,13 +1,13 @@
 # General Rodan functions
 
 ### I've uploaded the resources I need for my workflow, but they're not appearing in the 'Available Resources' list of the input port resource assignment pop-up.
-Most probably, this is just rodan taking its time. There can be a delay between uploading a file and that file actually appearing in the 'Resources' list. If you uploaded a resource right before opening the workflow, it might not appear in the 'Available Resources' list right away. All you have to do is leave the workflow page and come back and the file should appear.
-If it still doesn't, check that the file type is correct. The required file type for every input port is listed in the diagrams of each workflow. If the file type of an uploaded file is wrong, that file won't show up in the 'Available Resources' list. The file type of a resource is listed after its name, under 'Type'. Two things are possible here:
+Most probably, this is just rodan taking its time. There can be a delay between uploading a file and that file actually appearing in the 'Resources' list. If you uploaded a resource right before opening the workflow, it might not appear in the 'Available Resources' list right away. All you have to do is leave the workflow page and come back to it and the file should appear.
+If it still doesn't, check that the file type is correct. The required file type for every input port is listed in the diagrams of each workflow (which you can find [here](https://github.com/DDMAL/e2e-omr-resources/wiki/2.0-Pixel-and-layer-separation-training#21-building-the-pixel-workflow) for Pixel, [here](https://github.com/DDMAL/e2e-omr-resources/wiki/3.0-Interactive-Classifier-and-symbol-classification-training#31-building-the-workflow) for the Interactive Classifier, and [here](https://github.com/DDMAL/e2e-omr-resources/wiki/4.0-End%E2%80%90to%E2%80%90end-Optical-Music-Recognition) for the end-to-end OMR workflow). If the file type of an uploaded file is wrong, that file won't show up in the 'Available Resources' list. On Rodan, the file type of a resource is listed after its name, under 'Type'. If the resource type is not what it should be, two things are possible:
 - Check the original file you uploaded to make sure it's the correct type. If it's not, you'll have to convert it to the correct type before uploading it to rodan.
-- If you definitely uploaded the correct file type, but rodan is calling it something else, you can change a file type by selecting the resource and scrolling to the bottom of the right-hand menu. You should see a drop-down menu titled 'Type'. You can select the correct file type there. 
+- If you definitely uploaded the correct file type but rodan is calling it something else, you can change a file type by selecting the resource and scrolling to the bottom of the right-hand menu. You should see a drop-down menu titled 'Type'. You can select the correct file type there. 
 
 ### When I come back to a workflow, some of the jobs have moved.
-That's just a rodan quirk! It doesn't impeded Rodan's functions in any way, it just means you can't align your jobs nicely and keep them that way.
+That's just a Rodan quirk! It doesn't impeded Rodan's functions in any way, it just means you can't align your jobs nicely and keep them that way.
 
 # Pixel
 
