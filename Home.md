@@ -1,5 +1,5 @@
 > [!note]
-> This wiki is under construction, and more information will be added over the coming months and throughout the Summer 2024-Fall 2024 semesters. Please check back in over time. Until then, for specific explanations and details about jobs in Rodan, please visit the following site: https://ddmal.ca/e2e-omr-documentation/. Be sure to read the overview fully as well, and the section labelled 'tips'. The information contained here is in depth, along with some directions- for most cases a basic user seeking to learn and use Rodan for the first time will not need to know some of this information, but if you are curious it is available. 
+> This wiki was created to offer an accessible entry point into the world of Rodan for first-time users. For specific explanations and details about jobs in Rodan, please visit the following site: https://ddmal.ca/e2e-omr-documentation/. For most cases, a basic user seeking to learn and use Rodan for the first time will not need to know some of this information, but if you are curious it is available. 
 
 Welcome to the e2e-omr-resources wiki!
 
